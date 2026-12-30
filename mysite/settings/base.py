@@ -161,7 +161,7 @@ LOGIN_REDIRECT_URL = "wagtailadmin_home"
 
 # Wagtail settings
 
-WAGTAIL_SITE_NAME = "mysite"
+WAGTAIL_SITE_NAME = 'CRX-Pharma'
 
 WAGTAIL_ENABLE_UPDATE_CHECK = False
 
