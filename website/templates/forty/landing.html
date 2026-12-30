@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE HTML>
 <!--
 	Forty by HTML5 UP
@@ -9,8 +10,8 @@
 		<title>Landing - Forty by HTML5 UP</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="{% static 'forty/css/main.css' %}" />
+		<noscript><link rel="stylesheet" href="{% static 'forty/css/noscript.css' %}" /></noscript>
 	</head>
 	<body class="is-preload">
 
@@ -45,7 +46,7 @@
 					<section id="banner" class="style2">
 						<div class="inner">
 							<span class="image">
-								<img src="images/pic07.jpg" alt="" />
+								<img src="{% static 'forty/images/pic07.jpg' %}" alt="" />
 							</span>
 							<header class="major">
 								<h1>Landing</h1>
@@ -74,7 +75,7 @@
 							<section id="two" class="spotlights">
 								<section>
 									<a href="generic.html" class="image">
-										<img src="images/pic08.jpg" alt="" data-position="center center" />
+										<img src="{% static 'forty/images/pic08.jpg' %}" alt="" data-position="center center" />
 									</a>
 									<div class="content">
 										<div class="inner">
@@ -90,7 +91,7 @@
 								</section>
 								<section>
 									<a href="generic.html" class="image">
-										<img src="images/pic09.jpg" alt="" data-position="top center" />
+										<img src="{% static 'forty/images/pic09.jpg' %}" alt="" data-position="top center" />
 									</a>
 									<div class="content">
 										<div class="inner">
@@ -106,7 +107,7 @@
 								</section>
 								<section>
 									<a href="generic.html" class="image">
-										<img src="images/pic10.jpg" alt="" data-position="25% 25%" />
+										<img src="{% static 'forty/images/pic10.jpg' %}" alt="" data-position="25% 25%" />
 									</a>
 									<div class="content">
 										<div class="inner">
@@ -207,15 +208,19 @@
 					</footer>
 
 			</div>
+		{% block custom_assets %}
 
+		{% endblock %}
+
+		{% block custom_scripts %}
 		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<script src="{% static 'forty/js/jquery.min.js' %}"></script>
+			<script src="{% static 'forty/js/jquery.scrolly.min.js' %}"></script>
+			<script src="{% static 'forty/js/jquery.scrollex.min.js' %}"></script>
+			<script src="{% static 'forty/js/browser.min.js' %}"></script>
+			<script src="{% static 'forty/js/breakpoints.min.js' %}"></script>
+			<script src="{% static 'forty/js/util.js' %}"></script>
+			<script src="{% static 'forty/js/main.js' %}"></script>
 
 	</body>
 </html>
